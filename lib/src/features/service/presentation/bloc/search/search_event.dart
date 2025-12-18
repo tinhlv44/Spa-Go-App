@@ -1,0 +1,20 @@
+// presentation/bloc/search_event.dart
+part of 'search_bloc.dart';
+
+abstract class SearchEvent extends Equatable {
+  const SearchEvent();
+
+  @override
+  List<Object?> get props => [];
+}
+
+class SearchTextChangedEvent extends SearchEvent {
+  final String query;
+
+  const SearchTextChangedEvent(this.query);
+
+  @override
+  List<Object?> get props => [query];
+}
+
+class ClearSearchEvent extends SearchEvent {}
